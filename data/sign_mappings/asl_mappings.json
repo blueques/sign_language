@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "language": "ASL",
+    "version": "1.1",
+    "description": "American Sign Language word-to-animation mapping with detailed poses.",
+    "pose_system": "Frontend maps these abstract poses to 3D model bone rotations."
+  },
+  "alphabet": {
+    "a": { "type": "fingerspell", "dominantHand": { "shape": "fist_thumb_up" }, "duration_ms": 400 },
+    "b": { "type": "fingerspell", "dominantHand": { "shape": "flat_hand_thumb_tucked" }, "duration_ms": 400 },
+    "c": { "type": "fingerspell", "dominantHand": { "shape": "c_shape" }, "duration_ms": 400 },
+    "d": { "type": "fingerspell", "dominantHand": { "shape": "d_shape" }, "duration_ms": 400 },
+    "e": { "type": "fingerspell", "dominantHand": { "shape": "e_shape" }, "duration_ms": 400 }
+  },
+  "words": {
+    "hello": {
+      "type": "single_sign",
+      "movement": {
+        "type": "arc",
+        "from": { "dominantHand": { "shape": "b_shape", "position": "forehead" } },
+        "to": { "dominantHand": { "shape": "b_shape", "position": "side_out" } }
+      },
+      "facial_expression": "smile",
+      "duration_ms": 700
+    },
+    "thank you": {
+      "type": "single_sign",
+      "movement": {
+        "type": "linear",
+        "from": { "dominantHand": { "shape": "flat_hand", "position": "chin" } },
+        "to": { "dominantHand": { "shape": "flat_hand", "position": "forward" } }
+      },
+      "facial_expression": "grateful",
+      "duration_ms": 800
+    },
+    "please": {
+      "type": "single_sign",
+      "movement": { "type": "circular", "on": "chest", "dominantHand": { "shape": "flat_hand" } },
+      "duration_ms": 900
+    },
+    "yes": {
+      "type": "single_sign",
+      "movement": { "type": "nod", "dominantHand": { "shape": "fist" } },
+      "duration_ms": 500
+    },
+    "no": {
+      "type": "single_sign",
+      "dominantHand": { "shape": "no_shape" },
+      "movement": { "type": "snap" },
+      "duration_ms": 400
+    },
+    "i": {
+      "type": "single_sign",
+      "dominantHand": { "shape": "i_shape_point_chest" },
+      "duration_ms": 400
+    },
+    "you": {
+      "type": "single_sign",
+      "dominantHand": { "shape": "d_shape", "position": "forward" },
+      "duration_ms": 400
+    },
+    "friend": {
+      "type": "multi_part",
+      "parts": [
+        { "dominantHand": { "shape": "index_hook_up" }, "nonDominantHand": { "shape": "index_hook_down" }, "duration_ms": 300 },
+        { "dominantHand": { "shape": "index_hook_down" }, "nonDominantHand": { "shape": "index_hook_up" }, "duration_ms": 300 }
+      ]
+    },
+    "love": {
+      "type": "single_sign",
+      "bothHands": { "shape": "fist_cross_chest" },
+      "duration_ms": 700
+    }
+  },
+  "common_phrases": {
+    "how are you": ["how", "are", "you"],
+    "i love you": ["i", "love", "you"]
+  }
+}
